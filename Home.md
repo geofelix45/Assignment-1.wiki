@@ -8,3 +8,15 @@ This program is in working condition. It utilized a Trie Tree to store and organ
 [[file:///C:/Users/geova/Desktop/Assignment%201/Node.html|Home]]
 [[file:///C:/Users/geova/Desktop/Assignment%201/Menu.html|Home]]
 
+### UML/Design
+
+### Working Screenshots
+## 1.
+## 2.
+## 3.
+## 4.
+
+### Commit History
+
+### Demonstrate Project
+

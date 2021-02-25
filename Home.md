@@ -9,19 +9,28 @@ This program is in working condition. It utilized a Trie Tree to store and organ
 [[file:///C:/Users/geova/Desktop/Assignment%201/Menu.html|Home]]
 
 ### UML/Design
-![](https://github.com/geofelix45/Assignment-1/issues/7)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Blank%20diagram.png)
+
 ### Working Screenshots
 ## 1.
-![](https://github.com/geofelix45/Assignment-1/issues/3)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Screenshot%20(65).png)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Screenshot%20(66).png)
+
 ## 2.
-![](https://github.com/geofelix45/Assignment-1/issues/4)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Screenshot%20(67).png)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Screenshot%20(68).png)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Screenshot%20(69).png)
+
 ## 3.
-![](https://github.com/geofelix45/Assignment-1/issues/5)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Screenshot%20(70).png)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Screenshot%20(71).png)
+
 ## 4.
-![](https://github.com/geofelix45/Assignment-1/issues/6)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Screenshot%20(72).png)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Screenshot%20(73).png)
 
 ### Commit History
-![](https://github.com/geofelix45/Assignment-1/issues/8)
+![](https://github.com/geofelix45/Assignment-1/blob/master/Screenshot%20(75).png)
 
 ### Demonstrate Project
 

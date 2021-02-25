@@ -9,14 +9,19 @@ This program is in working condition. It utilized a Trie Tree to store and organ
 [[file:///C:/Users/geova/Desktop/Assignment%201/Menu.html|Home]]
 
 ### UML/Design
-https://github.com/geofelix45/Assignment-1/issues/7
+![](https://github.com/geofelix45/Assignment-1/issues/7)
 ### Working Screenshots
 ## 1.
+![](https://github.com/geofelix45/Assignment-1/issues/3)
 ## 2.
+![](https://github.com/geofelix45/Assignment-1/issues/4)
 ## 3.
+![](https://github.com/geofelix45/Assignment-1/issues/5)
 ## 4.
+![](https://github.com/geofelix45/Assignment-1/issues/6)
 
 ### Commit History
+![](https://github.com/geofelix45/Assignment-1/issues/8)
 
 ### Demonstrate Project
 
